@@ -15,6 +15,7 @@ LIMIT_CASES = [
     # add TC1 and TC2 here, one per line
     (44, 3, "booked"),       # TC1
     (45, 2, "closed"),       # TC2
+    (45, 3, "waiting_list"), # TC5
 ]
 
 # booking_status(has_consent, hours_since_booking)  ->  "confirmed", "held" or "cancelled"
