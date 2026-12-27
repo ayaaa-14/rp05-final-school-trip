@@ -1,10 +1,9 @@
-## About
-A school trip bus booking rule system that helps students book seats and ensures unconfirmed bookings without parental consent are cancelled after 48 hours.
-
-
 # School Trip Seat Booking
 
 A simple Python rule checker for managing school trip seat bookings, deadlines, and parental consent holds.
+
+## About
+A school trip bus booking rule system that helps students book seats and ensures unconfirmed bookings without parental consent are cancelled after 48 hours.
 
 ## How to use it
 The booking rules are in `rules.py`:
